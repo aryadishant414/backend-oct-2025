@@ -1,6 +1,10 @@
 // server.js
 const express = require('express');
 const app = express();
+const cors = require('cors');
+
+
+app.use(cors());
 
 app.get('/api/users', (req, res) => {
   res.json([{name:'Alice'},{name:'Bob'},{name:'Charlie'}]);
